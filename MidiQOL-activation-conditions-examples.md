@@ -7,10 +7,12 @@ Change accordingly:<br>
 ## For source **Actor**
 ### From Actor5e#rollData
 ```js
-abilities.str.value >= 22 //if strength value is higher than or equal to 22
+abilities.str.value >= 22
+//true if strength value is higher than or equal to 22
 ```
 ```js
-attributes.hp.value < attributes.hp.max/2 //if current hp is lower than 1/2 max
+attributes.hp.value < attributes.hp.max/2
+//true if current hp is lower than 1/2 max
 ```
 
 ***
@@ -18,25 +20,30 @@ attributes.hp.value < attributes.hp.max/2 //if current hp is lower than 1/2 max
 **Something of note** _is that MidiQOL adds `effects` and `flags` in the rollData, so you can use something like_
 ### Effects
 ```js
-effects.some(eff=>eff.label==="Fighting Style: Defense") //this returns true if the actor has an AE named Fighting Style: Defense.
+effects.some(eff=>eff.label==="Fighting Style: Defense")
+//this returns true if the actor has an AE named Fighting Style: Defense.
 ```
 ### Flags
 ```js
-flags["tidy5e-sheet"].eyes === "Green" //this one checks if the actor has a flag under tidy-5e sheet scope for eyes entry being Green :D
+flags["tidy5e-sheet"].eyes === "Green"
+//this one checks if the actor has a flag under tidy-5e sheet scope for eyes entry being Green :D
 ```
 
 ***
 ## For target **Actor**
 ### Target Actor5e#rollData
 ```js
-target.attributes.hp.value !== target.attributes.hp.max //true if current hp is not equal to max hp.
+target.attributes.hp.value !== target.attributes.hp.max 
+//true if current hp is not equal to max hp.
 ```
 ```js
-target.effects.some(eff=>eff.getFlag("core","statusId") === CONFIG.statusEffects.find(eff=>eff.label === CONFIG.DND5E.conditionTypes.blinded).id) //true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
+target.effects.some(eff=>eff.getFlag("core","statusId") === CONFIG.statusEffects.find(eff=>eff.label === CONFIG.DND5E.conditionTypes.blinded).id) 
+//true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
 ```
 
 ***
 ###  A slightly different check instead of `raceOrType`
 ```js
- target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase().includes("undead") //first for NPCs and second for PCs
+ target.details.type?.value === "undead" || target.details.race.toLocaleLowerCase().includes("undead")
+//first for NPCs and second for PCs
 ```
