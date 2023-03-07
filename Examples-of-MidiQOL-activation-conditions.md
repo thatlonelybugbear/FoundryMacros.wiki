@@ -12,6 +12,9 @@ abilities.str.value >= 22 //if strength value is higher than or equal to 22
 ```js
 attributes.hp.value < attributes.hp.max/2 //if current hp is lower than 1/2 max
 ```
+
+***
+
 **Something of note** _is that MidiQOL adds `effects` and `flags` in the rollData, so you can use something like_
 ### Effects
 ```js
