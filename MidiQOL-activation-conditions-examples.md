@@ -1,4 +1,4 @@
-To use them first you will need to go to MidiQOL settings -> Workflow Settings -> Workflow tab and navigate to the bottom.<br>
+To use them, first of all you will need to go to `MidiQOL settings -> Workflow Settings -> Workflow tab` and navigate to the bottom.<br>
 Change accordingly:<br>
 ![image](https://user-images.githubusercontent.com/7237090/223534292-5ed56f62-3c60-491e-9977-01e1840377fe.png)<br>
 
