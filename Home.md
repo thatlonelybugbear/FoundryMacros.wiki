@@ -1,1 +1,1 @@
-## Welcome to the FoundryMacros wiki, mostly to use alongside MidiQOL module by tposney!
+Welcome to the LonelyBugbear's FoundryMacros wiki, mostly to help with automation using MidiQOL module by tposney!
