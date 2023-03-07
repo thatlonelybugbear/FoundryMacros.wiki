@@ -1,1 +1,0 @@
-[MidiQOL readme for Activation Conditions](https://gitlab.com/tposney/midi-qol#roll-other-formula-for-rwakmwak-roll-other-formula-for-spells)
