@@ -4,8 +4,8 @@ Change accordingly:<br>
 
 ***
 
-## For source **Actor**
-### From Actor5e#rollData
+* ## For source **Actor**
+### **From Actor5e#rollData**
 ```js
 abilities.str.value >= 22
 //true if strength value is higher than or equal to 22
@@ -18,12 +18,12 @@ attributes.hp.value < attributes.hp.max/2
 ***
 
 **Something of note** _is that MidiQOL adds `effects` and `flags` in the rollData, so you can use something like_
-### Effects
+### **Effects**
 ```js
 effects.some(eff=>eff.label==="Fighting Style: Defense")
 //this returns true if the actor has an AE named Fighting Style: Defense.
 ```
-### Flags
+### **Flags**
 ```js
 flags["tidy5e-sheet"].eyes === "Green"
 //this one checks if the actor has a flag under tidy-5e sheet scope for eyes entry being Green :D
@@ -31,7 +31,7 @@ flags["tidy5e-sheet"].eyes === "Green"
 
 ***
 ## For target **Actor**
-### Target Actor5e#rollData
+### **Target Actor5e#rollData**
 ```js
 target.attributes.hp.value !== target.attributes.hp.max 
 //true if current hp is not equal to max hp.
