@@ -4,7 +4,7 @@ Change accordingly:<br>
 
 ***
 
-* ## For source **Actor**
+## For source **Actor**
 ### **From Actor5e#rollData**
 ```js
 abilities.str.value >= 22
