@@ -7,6 +7,10 @@ Change accordingly:<br>
 
 ## For source **Actor**
 ### **From Actor5e#rollData**
+Select a token on a scene, open console (F12 on Windows or Cmd + Option + J on Mac) and type: <br>
+`_token.actor.getRollData()`<br>
+Everything that can be found in the returned values, can be accessed directly by Activation Conditions.
+
 ```js
 abilities.str.value >= 22
 //true if strength value is higher than or equal to 22
