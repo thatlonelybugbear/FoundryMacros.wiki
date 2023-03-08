@@ -1,4 +1,4 @@
-### 1. Pack Tactics
+### Pack Tactics
 - Create an Item (feature) called Pack Tactics.
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
