@@ -4,5 +4,5 @@
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
   - Effect with: 
     - `key`: `flags.midi-qol.advantage.attack.mwak`
-    - `mode`: `0`
+    - `mode`: `Custom`
     - `value`: `findNearby(-1, targetUuid, 5, 0).length > 1`
