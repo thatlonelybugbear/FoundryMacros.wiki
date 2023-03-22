@@ -7,7 +7,7 @@ _**MidiQOL and DAE are meant to be prerequisites for these.**_
   - Effect with: 
     - `key`: `flags.midi-qol.advantage.attack.mwak`
     - `mode`: `Custom`
-    - `value`: `findNearby(-1, targetUuid, 5, 0).length > 1`<br>
+    - `value`: `findNearby(-1, targetUuid, 5, {}).length > 1`<br>
 
 This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target.
 ***
