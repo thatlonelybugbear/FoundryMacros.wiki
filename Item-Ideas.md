@@ -1,4 +1,4 @@
-_**MidiQOL and DAE are meant to be prerequisites for these. **_
+_**MidiQOL and DAE are meant to be prerequisites for these.**_
 
 ### Pack Tactics
 - Create an Item (feature).
