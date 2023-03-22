@@ -8,3 +8,18 @@
     - `value`: `findNearby(-1, targetUuid, 5, 0).length > 1`<br>
 
 This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target.
+
+### Advantage on Attacks against Fire Elementals and they have disadvantage to hit you.
+- Create an Item (feature).
+- Create a DAE on it, with:
+  - `Transfer to actor on item equip` checked in the Details tab of the DAE.
+  - and two Effects entries: 
+    - `key`: `flags.midi-qol.advantage.attack.all`
+    - `mode`: `Custom`
+    - `value`: `target.details.type?.value?.toLocaleLowerCase().includes("elemental") && target.details.type?.subtype?.toLocaleLowerCase().includes("fire")`<br>
+and <br>
+    - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
+    - `mode`: `Custom`
+    - `value`: `target.details.type?.value?.toLocaleLowerCase().includes("elemental") && target.details.type?.subtype?.toLocaleLowerCase().includes("fire")`<br>
+ 
+This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target.
