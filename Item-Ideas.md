@@ -25,6 +25,8 @@ and <br>
     - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
     - `mode`: `Custom`
     - `value`: `target.details.type?.value?.toLocaleLowerCase().includes("elemental") && target.details.type?.subtype?.toLocaleLowerCase().includes("fire")`<br>
+
+Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and applies advantage/disadvantage when needed.
 ***
 
  
