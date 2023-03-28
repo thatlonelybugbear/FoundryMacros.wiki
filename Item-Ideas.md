@@ -36,7 +36,7 @@ Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and a
   - and an Effect entry: 
     - `key`: `flags.midi-qol.disadvantage.attack.all`
     - `mode`: `Custom`
-    - `value`: `findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type==="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})`<br>
+    - `value`: `findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type=="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})`<br>
 
 _Conditional disadvantage on skill checks not yet implemented in MidiQOL_<br>
 
