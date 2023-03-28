@@ -29,7 +29,7 @@ and <br>
 Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and applies advantage/disadvantage when needed.
 ***
 
-### Sunlight Sensitivity disadvantage when attacking inside the dim radius of a creature emitting a light with `Sunburst` animation type!
+### Sunlight Sensitivity attacking disadvantage.
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
