@@ -38,6 +38,7 @@ Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and a
     - `mode`: `Custom`
     - `value`: `findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type==="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})`<br>
 _Disadvantage on skill checks not yet implemented_<br>
+
 Checks if the sunlight sensitive creature is inside the dim radius of a creature emitting light which has theSunburst animation type.
 ***
  
