@@ -29,4 +29,15 @@ and <br>
 Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and applies advantage/disadvantage when needed.
 ***
 
+### Sunlight Sensitivity disadvantage when attacking inside the dim radius of a creature emitting a light with `Sunburst` animation type!
+- Create an Item (feature).
+- Create a DAE on it, with:
+  - `Transfer to actor on item equip` checked in the Details tab of the DAE.
+  - and two Effects entries: 
+    - `key`: `flags.midi-qol.disadvantage.attack.all`
+    - `mode`: `Custom`
+    - `value`: `findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type==="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})`<br>
+_Disadvantage on skill checks not yet implemented_<br>
+Checks if the sunlight sensitive creature is inside the dim radius of a creature emitting light which has theSunburst animation type.
+***
  
