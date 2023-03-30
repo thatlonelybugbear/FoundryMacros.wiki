@@ -39,7 +39,8 @@ flags["tidy5e-sheet"].eyes === "Green"
 ### **Target Actor5e#rollData**
 ```js
 ["dragon"].includes(raceOrType)
-//true if the target is a Dragon. Match it for an Other Formula damage for the easiest way to add extra damage against a specific type of creature.
+//true if the target is a Dragon. Use it with an Other Formula damage (eg 1d6[radiant]
+// for the easiest way to add extra damage against a specific type of creature.
 ```
 ```js
 target.attributes.hp.value !== target.attributes.hp.max 
