@@ -5,7 +5,7 @@ _**MidiQOL and DAE are meant to be prerequisites for these.**_
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
   - Effect with: 
-    - `key`: `flags.midi-qol.advantage.attack.mwak`
+    - `key`: `flags.midi-qol.advantage.attack.all`
     - `mode`: `Custom`
     - `value`: `findNearby(-1, targetUuid, 5, {}).length > 1`<br>
 
