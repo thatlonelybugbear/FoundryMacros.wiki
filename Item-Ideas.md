@@ -42,4 +42,15 @@ _Conditional disadvantage on skill checks not yet implemented in MidiQOL_<br>
 
 Checks if the sunlight sensitive creature is inside the dim radius of a creature emitting light which has the `Sunburst` animation type.
 ***
- 
+
+### Gavel of the Venn Rune - Arbiters Shield.
+- Create an Item (feature).
+- Create a DAE on it, with:
+  - `Transfer to actor on item equip` checked in the Details tab of the DAE.
+  - and an Effect entry: 
+    - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
+    - `mode`: `Custom`
+    - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
+
+Opponents roll attacks against you with disadvantage until your first turn in combat.
+***
