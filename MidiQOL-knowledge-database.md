@@ -40,9 +40,9 @@ https://discord.com/channels/170995199584108546/1010273821401555087/109247715986
 **DR** keys are damage reduction, like stones endurance, deflect missiles, and heavy armor master(the keys will have midi in them)<br>
 **dr** keys are damage resistance, which is when damage is halved like rage, or evasion.  (the keys will have system in them or data if v9)
 
-Overtime Effects Cheat Sheet:
+- Overtime Effects Cheat Sheet:
 https://discord.com/channels/170995199584108546/1010273821401555087/1091157061989060658
 
-Legacy Info:
+- Legacy Info:
 Dfreds CE 4.0+ requires midi 32+ and dae 22+.<br>
 Dnd5e 2.0.3 requires legacy versions of midi 24 and dae 14 and times up 10.3.  Any later versions are untested and most likely will have breakages.
