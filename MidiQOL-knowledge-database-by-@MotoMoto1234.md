@@ -41,7 +41,7 @@ https://discord.com/channels/170995199584108546/1010273821401555087/109247715986
 **dr** keys are damage resistance, which is when damage is halved like rage, or evasion.  (the keys will have system in them or data if v9)
 
 - Overtime Effects Cheat Sheet:
-https://discord.com/channels/170995199584108546/1010273821401555087/1091157061989060658
+https://github.com/MotoMoto1234/Midi-Wiki/wiki/Overtime-Cheat-Sheet
 
 - Legacy Info:
 Dfreds CE 4.0+ requires midi 32+ and dae 22+.<br>
