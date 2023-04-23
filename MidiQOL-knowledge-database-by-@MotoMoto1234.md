@@ -14,6 +14,7 @@ Multiattack 5e<br>
 Effective Transferral<br>
 Attack Roll Check for Dnd5e<br>
 Advanced Spell Effects(non beta version)<br>
+Obsidian <br>
 
 ## Concentration conflicts 
 _(Only use one, shut the others off):_
