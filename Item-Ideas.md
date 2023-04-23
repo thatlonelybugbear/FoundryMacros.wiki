@@ -1,6 +1,7 @@
 _**MidiQOL and DAE are meant to be prerequisites for these.**_
 
-### Pack Tactics
+### Pack Tactics.
+_This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target._
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
@@ -9,11 +10,11 @@ _**MidiQOL and DAE are meant to be prerequisites for these.**_
     - `mode`: `Custom`
     - `value`: `findNearby(-1, targetUuid, 5, {}).length > 1`<br>
 
-This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target.
 ***
 
 
 ### Advantage on Attacks against Fire Elementals and they have disadvantage to hit you.
+_Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and applies advantage/disadvantage when needed._
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
@@ -26,11 +27,10 @@ and <br>
     - `mode`: `Custom`
     - `value`: `target.details.type?.value?.toLocaleLowerCase().includes("elemental") && target.details.type?.subtype?.toLocaleLowerCase().includes("fire")`<br>
 
-Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and applies advantage/disadvantage when needed.
 ***
 
 ### Sunlight Sensitivity attacking disadvantage.
-- Create an Item (feature).
+_Conditional disadvantage on skill checks not yet implemented in MidiQOL_- Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
   - and an Effect entry: 
@@ -38,12 +38,13 @@ Checks if the opponent creature is set as a Type: Elemental, Subtype: Fire and a
     - `mode`: `Custom`
     - `value`: `findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type=="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})`<br>
 
-_Conditional disadvantage on skill checks not yet implemented in MidiQOL_<br>
+<br>
 
 Checks if the sunlight sensitive creature is inside the dim radius of a creature emitting light which has the `Sunburst` animation type.
 ***
 
 ### Gavel of the Venn Rune - Arbiters Shield.
+_Opponents roll attacks against you with disadvantage until your first turn in combat._
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
@@ -51,6 +52,15 @@ Checks if the sunlight sensitive creature is inside the dim radius of a creature
     - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
     - `mode`: `Custom`
     - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
+***
 
-Opponents roll attacks against you with disadvantage until your first turn in combat.
+### Rogue's Assassinate.
+_Attack with advantage against targets that haven't acted yet, during the first turn in combat._
+- Create an Item (feature).
+- Create a DAE on it, with:
+  - `Transfer to actor on item equip` checked in the Details tab of the DAE.
+  - and an Effect entry:
+     - `key`: `flags.midi-qol.advantage.attack.all`
+     - `mode`: `Custom`
+     - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
 ***
