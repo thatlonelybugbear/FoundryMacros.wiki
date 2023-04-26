@@ -66,7 +66,7 @@ _Attack with advantage against targets that haven't acted yet, during the first 
 ***
 
 ### Invisibility condition vs See invisibility.
-_These conditionals on the DAE Midi-QOL flags should correctly identify if actor on which the Invisible condition is applied, is in range of another actor with the See Invisible sight detection Mode and correctly apply relevant (dis/)advantage to attacks._
+_These conditionals on the DAE Midi-QOL flags should correctly identify if the actor on which the Invisible condition is applied, is in range of another actor with the See Invisible sight detection Mode and correctly apply relevant (dis/)advantage to attacks._
 - On the DFreds or otherwise provided Invisible condition alter the relevant MidiQOL flags as shown.
   - `key`: `flags.midi-qol.advantage.attack.all`
   - `mode`: `Custom`
