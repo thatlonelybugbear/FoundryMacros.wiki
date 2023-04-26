@@ -64,3 +64,15 @@ _Attack with advantage against targets that haven't acted yet, during the first 
      - `mode`: `Custom`
      - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
 ***
+
+### Invisibility condition vs See invisibility.
+_These conditionals on the DAE Midi-QOL flags should correctly identify if actor on which the Invisible condition is applied, is in range of another actor with the See Invisible sight detection Mode and correctly apply relevant (dis/)advantage to attacks._
+- On the DFreds or otherwise provided Invisible condition alter the relevant MidiQOL flags as shown.
+  - `key`: `flags.midi-qol.advantage.attack.all`
+  - `mode`: `Custom`
+  - `value`: `workflow.targets?.first().detectionModes?.find(d=>d.id === "seeInvisibility") ? MidiQOL.getDistance(workflow.token,workflow.targets.first(),false,true) > workflow.targets.first().detectionModes.find(d=>d.id === "seeInvisibility").range : true`
+<br>and
+  - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
+  - `mode`: `Custom`
+  - `value`: `workflow.token?.document.detectionModes?.find(d=>d.id === "seeInvisibility") ? MidiQOL.getDistance(workflow.token,workflow.targets.first(),false,true) > workflow.token.document.detectionModes.find(d=>d.id === "seeInvisibility").range : true;`<br>
+***
