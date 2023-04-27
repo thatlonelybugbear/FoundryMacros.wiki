@@ -41,6 +41,8 @@ flags["tidy5e-sheet"].eyes === "Green"
 ["dragon"].includes(raceOrType)
 //true if the target is a Dragon. Use it with an Other Formula damage (eg 1d6[radiant]
 // for the easiest way to add extra damage against a specific type of creature.
+
+//can include more that one ["undead","construct"].includes(raceOrType)
 ```
 ```js
 target.attributes.hp.value !== target.attributes.hp.max 
