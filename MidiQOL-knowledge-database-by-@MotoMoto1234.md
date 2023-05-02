@@ -34,8 +34,9 @@ _(Only use one, shut the others off):_
 
 - When editing owned items(items on actors) active effects beware of duplicating active effects that interfere.  Always check the actors effect tab for rogue ae's or lack of ae's.
 
-- When troubleshooting issues of unknown advantage/disadvantage flags, its useful to turn on Attribution, follow the two images in this link:
-https://discord.com/channels/170995199584108546/1010273821401555087/1092477159865589852
+- When troubleshooting issues of unknown advantage/disadvantage flags, its useful to turn on Attribution.<br>
+Go to `MidiQOL settings => Workflow settings => Misc tab` and in the `Move roll formula to tooltip` choose `Advantage Attribution`:<br>
+![image](https://user-images.githubusercontent.com/7237090/235696846-d223338f-ec0c-49f6-9eaa-c7a8486189cc.png)
 
 - Damage resistance and Damage Reduction keys are very commonly confused in midiqol:<br>
 **DR** keys are damage reduction, like stones endurance, deflect missiles, and heavy armor master(the keys will have midi in them)<br>
