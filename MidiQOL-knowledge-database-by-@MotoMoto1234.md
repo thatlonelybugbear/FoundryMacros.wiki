@@ -6,7 +6,7 @@ Fast Rolling by Default<br>
 Fast Rolls or Quick Rolls<br>
 Dice Tooltips<br>
 Taragnor's Gm Paranoia<br>
-WIRE(Whistler's Item Rolls Extended)<br>
+WIRE (Whistler's Item Rolls Extended)<br>
 Minimal Roll Enhancements<br>
 Retroactive Advantage/Disadvantage<br>
 Max Crit<br>
