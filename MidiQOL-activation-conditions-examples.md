@@ -25,7 +25,8 @@ attributes.hp.value < attributes.hp.max/2
 **Something of note** _is that MidiQOL adds `effects` and `flags` in the rollData, so you can use something like_
 ### **Effects**
 ```js
-effects.some(eff=>eff.label==="Fighting Style: Defense")
+effects.some(eff=>eff.label==="Fighting Style: Defense") //v10
+!!effects.getName("Fighting Style: Defense")             //v11
 //this returns true if the actor has an AE named Fighting Style: Defense.
 ```
 ### **Flags**
