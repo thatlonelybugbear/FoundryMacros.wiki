@@ -1,7 +1,7 @@
 ## Midi does not work with:
 Ready Set Roll<br>
 Better Rolls for 5e<br>
-Roll Groups<br>
+Roll Groups (somewhat works)<br>
 Fast Rolling by Default<br>
 Fast Rolls or Quick Rolls<br>
 Dice Tooltips<br>
