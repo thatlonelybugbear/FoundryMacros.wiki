@@ -23,7 +23,8 @@ _(Only use one, shut the others off):_
  - Concentration Notifier Module
  - Combat Utility Belt Concentrator
 
-## The following modules have template settings that step on midi:
+## The following template modules need to have their <br>settings adjusted to work alongside midi:
+
  - Spell Template Manager
  - Automated Animations
  - SIFT
