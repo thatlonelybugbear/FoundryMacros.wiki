@@ -53,6 +53,10 @@ target.attributes.hp.value !== target.attributes.hp.max
 target.effects.some(eff=>eff.getFlag("core","statusId") === CONFIG.statusEffects.find(eff=>eff.label === CONFIG.DND5E.conditionTypes.blinded).id) 
 //true if the target has the Blinded Status Effect, no matter which module you use to set it up. ~ I think it should work :D 
 ```
+```js
+target.traits.ci.value.has('poisoned')
+//true if the target has Condition Immunity against being Poisoned
+```
 
 ***
 ###  A slightly different check instead of `raceOrType`
