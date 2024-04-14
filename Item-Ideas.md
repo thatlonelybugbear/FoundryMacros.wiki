@@ -36,7 +36,9 @@ _Conditional disadvantage on skill checks not yet implemented in MidiQOL_- Creat
   - and an Effect entry: 
     - `key`: `flags.midi-qol.disadvantage.attack.all`
     - `mode`: `Custom`
-    - `value`: ```findNearby(null,tokenUuid,canvas.scene.width).some((t) => t.document.light.animation.type=="sunburst" && getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim)```
+    - `value`: ```findNearby(null,tokenUuid,200).some((t) => t.document.light.animation.type=="sunburst" && getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim)```
+
+*use a big enough distance in the findNearby function to try to catch all relevant lights on tokens. Some more checks needed for lights on scene, which cannot be done currently.
 <br>
 
 <br>
