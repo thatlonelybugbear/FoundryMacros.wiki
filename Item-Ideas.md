@@ -36,7 +36,7 @@ _Conditional disadvantage on skill checks not yet implemented in MidiQOL_- Creat
   - and an Effect entry: 
     - `key`: `flags.midi-qol.disadvantage.attack.all`
     - `mode`: `Custom`
-    - `value`: ```findNearby(null,tokenUuid,canvas.scene.width).some(function (t) {if (t.document.light.animation.type=="sunburst" && MidiQOL.getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim) return true})```
+    - `value`: ```findNearby(null,tokenUuid,canvas.scene.width).some((t) => t.document.light.animation.type=="sunburst" && getDistance(t,fromUuidSync(tokenUuid).object) <= t.document.light.dim)```
 <br>
 
 <br>
