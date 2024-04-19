@@ -58,14 +58,18 @@ _Opponents roll attacks against you with disadvantage until your first turn in c
 ***
 
 ### Rogue's Assassinate.
-_Attack with advantage against targets that haven't acted yet, during the first turn in combat._
+_Attack with advantage against targets that haven't acted yet, during the first turn in combat.(update from Michael)_
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
   - and an Effect entry:
      - `key`: `flags.midi-qol.advantage.attack.all`
      - `mode`: `Custom`
-     - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
+     - `value`: `target?.token?.combatant?.combat?.round === 1 && target.token.combatant.combat.turn < Object.entries(target.token.combatant.combat.turns).find(i=>i[1].tokenId === target.tokenId)`
+  - and another:
+     - `key`: `flags.midi-qol.critical.all`
+     - `mode`: `Custom`
+     - `value`: `target?.effects?.some(eff=>eff.name === 'Surprised')`<br>
 ***
 
 ### Invisibility condition vs See invisibility.
