@@ -54,7 +54,7 @@ _Opponents roll attacks against you with disadvantage until your first turn in c
   - and an Effect entry: 
     - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
     - `mode`: `Custom`
-    - `value`: `game.combat?.round === 1 && game.combat.turn < Object.entries(game.combat.turns).find(i=>i[1].tokenId === game.user.targets?.first().id)[0]`<br>
+    - `value`: `target?.token?.combatant?.combat?.round === 1 && target.token.combatant.combat.turn < target.token.combatant.combat.turns.findIndex(i=>i.tokenId === target.tokenId)`<br>
 ***
 
 ### Rogue's Assassinate.
