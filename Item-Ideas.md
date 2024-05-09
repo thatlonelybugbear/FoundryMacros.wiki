@@ -65,7 +65,7 @@ _Attack with advantage against targets that haven't acted yet, during the first 
   - and an Effect entry:
      - `key`: `flags.midi-qol.advantage.attack.all`
      - `mode`: `Custom`
-     - `value`: `target?.token?.combatant?.combat?.round === 1 && target.token.combatant.combat.turn < Object.entries(target.token.combatant.combat.turns).find(i=>i[1].tokenId === target.tokenId)`
+     - `value`: `target?.token?.combatant?.combat?.round === 1 && target.token.combatant.combat.turn < target.token.combatant.combat.turns.findIndex(i=>i.tokenId === target.tokenId)`
   - and another:
      - `key`: `flags.midi-qol.critical.all`
      - `mode`: `Custom`
