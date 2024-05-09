@@ -77,9 +77,9 @@ _These conditionals on the DAE Midi-QOL flags should correctly identify if the a
 - On the DFreds or otherwise provided Invisible condition alter the relevant MidiQOL flags as shown.
   - `key`: `flags.midi-qol.advantage.attack.all`
   - `mode`: `Custom`
-  - `value`: `workflow.targets?.first().detectionModes?.find(d=>d.id === "seeInvisibility") ? MidiQOL.getDistance(workflow.token,workflow.targets.first(),false,true) > workflow.targets.first().detectionModes.find(d=>d.id === "seeInvisibility").range : true`
+  - `value`: `workflow.targets?.first().detectionModes?.find(d=>d.id === "seeInvisibility") ? computeDistance(workflow.token,workflow.targets.first(),true) > workflow.targets.first().detectionModes.find(d=>d.id === "seeInvisibility").range : true`
 <br>and
   - `key`: `flags.midi-qol.grants.disadvantage.attack.all`
   - `mode`: `Custom`
-  - `value`: `workflow.token?.document.detectionModes?.find(d=>d.id === "seeInvisibility") ? MidiQOL.getDistance(workflow.token,workflow.targets.first(),false,true) > workflow.token.document.detectionModes.find(d=>d.id === "seeInvisibility").range : true;`<br>
+  - `value`: `workflow.token?.document.detectionModes?.find(d=>d.id === "seeInvisibility") ? computeDistance(workflow.token,workflow.targets.first(),true) > workflow.token.document.detectionModes.find(d=>d.id === "seeInvisibility").range : true;`<br>
 ***
