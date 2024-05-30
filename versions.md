@@ -1,5 +1,3 @@
-
-
 ![Latest Version](https://img.shields.io/badge/dynamic/json.png?url=https://gitlab.com/tposney/dae/-/raw/dndv3/package/module.json?ref_type=heads&label=DAE&query=$.version&colorB=yellow&style=for-the-badge)
 
 ![Latest Version](https://img.shields.io/badge/dynamic/json.png?url=https://gitlab.com/tposney/midi-qol/-/raw/dnd3/package/module.json?ref_type=heads&label=Midi-QOL&query=$.version&colorB=yellow&style=for-the-badge)
