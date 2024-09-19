@@ -8,7 +8,7 @@ _This will give advantage to melee weapon attacks when there is an ally of the a
   - Effect with: 
     - `key`: `flags.midi-qol.advantage.attack.all`
     - `mode`: `Custom`
-    - `value`: `findNearby(-1, targetUuid, 5, {}).length > 1`<br>
+    - `value`: `findNearbyCount(-1, targetUuid, 5, {}) > 1`<br>
 
 ***
 
