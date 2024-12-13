@@ -1,7 +1,7 @@
 _**MidiQOL and DAE are meant to be prerequisites for these.**_
 
 ### Pack Tactics.
-_This will give advantage to melee weapon attacks when there is an ally of the attacker within 5ft of the target._
+_This will give advantage to all attacks when there is an ally of the attacker within 5ft of the target._
 - Create an Item (feature).
 - Create a DAE on it, with:
   - `Transfer to actor on item equip` checked in the Details tab of the DAE.
